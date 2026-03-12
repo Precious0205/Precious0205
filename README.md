@@ -23,5 +23,7 @@ Seeking internship and graduate opportunities in Data and Business Analysis
 ## Connect With Me
 www.linkedin.com/in/nkosinathi-skosana-40a4a3331
 
+https://github.com/Precious0205/CV/blob/main/Nkosinathi_Skosana_CV.pdf
+
 ## GitHub Stats
 ![Precious0205's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Precious0205&show_icons=true&theme=dark)
